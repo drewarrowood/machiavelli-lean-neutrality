@@ -1,0 +1,11 @@
+name = "machiavelli-neutrality"
+version = "0.1.0"
+defaultTargets = ["Machiavelli"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+pp.unicode.fun = true
+
+[[lean_lib]]
+name = "Machiavelli"
